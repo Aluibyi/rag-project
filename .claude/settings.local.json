@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(redis-cli ping *)",
+      "Bash(net start *)",
+      "Bash(findstr -i mysql)",
+      "Bash(uv run *)",
+      "Bash(mysql *)",
+      "Bash(where uv *)",
+      "Bash(/c/Program Files/MySQL/MySQL Server 8.0/bin/mysql *)"
+    ]
+  }
+}

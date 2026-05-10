@@ -1,0 +1,28 @@
+# ====================== 向量数据库 / 知识库核心配置 ======================
+# ChromaDB 集合名称（相当于数据库表名，不用改）
+collection_name: rag_collection
+
+# 向量数据库本地存储路径（所有向量数据存在这里，自动创建文件夹）
+persist_directory: data/chromadb
+
+# 检索时返回最相似的 TOP-K 条数据（默认5条够用）
+k: 5
+
+# 知识库文件存放目录（把 txt/pdf/md/docx 放这里就能自动读取）
+data_path: data
+
+# 文件 MD5 记录（防止重复上传同一个文件）
+md5_hex_store: data/md5_hex_store/md5_hex_store.txt
+
+# 支持的知识库文件类型（自动识别这些格式）
+allow_knowledge_file_types: ["txt", "pdf", "md", "pptx", "docx"]
+
+# ====================== 文本切片（分块）配置 ======================
+# 每个文本块的最大长度（越大越完整，越小越精准）
+chunk_size: 200
+
+# 文本块之间的重叠长度（防止句子被切断）
+chunk_overlap: 20
+
+# 文本分割符号（按段落→换行→句号→感叹号→问号→空格依次切割）
+separators : ["\n\n", "\n", "。", "！", "？", "!", "?", " ", ""]

@@ -1,0 +1,8 @@
+# 聊天模型配置
+chat_model_name: qwen-plus-2025-07-28
+
+# 文本嵌入模型（阿里云免费）
+text_embedding_model_name: text-embedding-v4
+
+# 重排序模型（本地模型，不用动，不用可以注释掉）
+#reranker_model_name: qwen3-reranker-0.6b
